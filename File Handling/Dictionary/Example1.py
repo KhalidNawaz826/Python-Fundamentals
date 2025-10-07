@@ -1,0 +1,17 @@
+def main():
+    d = {}
+    d["spam"] = 3
+    print(d)
+    d.update({"spam":1,"eggs":2})
+    print(d)
+    print("d has", len(d),"items")
+    print("eggs" in d)
+    print("keys: ", list(d.keys()))
+    print("Values:",list(d.values()))
+    for key in d:
+        print(key,d[key])
+    print(d.get("toast","not in dictionary"))
+    print(d.get("eggs","not in dictionary"))
+    del (d["eggs"])
+    print(d)
+main()

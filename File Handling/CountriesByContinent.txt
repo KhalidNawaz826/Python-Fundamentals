@@ -1,0 +1,3 @@
+Austria,Europe
+Australia,Oceania
+Argentina,South America

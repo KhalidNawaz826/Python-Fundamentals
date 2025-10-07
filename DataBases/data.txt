@@ -1,0 +1,23 @@
+From: user1@example.com
+Subject: Meeting Reminder
+From: user2@example.com
+Subject: Project Update
+From: user1@example.com
+Subject: Follow-up
+From: user3@example.com
+Subject: Newsletter
+From: user2@example.com
+Subject: Budget Report
+From: user4@example.com
+Subject: Invitation
+From: user1@example.com
+Subject: Re: Meeting Reminder
+From: user3@example.com
+Subject: Monthly Report
+From: user2@example.com
+Subject: Feedback Request
+From: user4@example.com
+Subject: Thank You
+From: user1@example.com
+Subject: Re: Follow-up
+

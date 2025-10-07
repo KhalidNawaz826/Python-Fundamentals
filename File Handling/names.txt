@@ -1,0 +1,4 @@
+pakistan,Asia,796,25000
+saudi,middle east,340,43000
+california,America,240,23000
+india,Asia,890,67000

@@ -1,0 +1,76 @@
+Wings,silent
+The Broadway Melody,musical
+All Quiet on the Western Front,war
+Cimarron,western
+Grand Hotel,drama
+Cavalcade,drama
+It Happened One Night,romantic comedy
+Mutiny on the Bounty,adventure
+The Great Ziegfeld,musical
+The Life of Emile Zola,biography
+You Can't Take It with You,comedy
+Gone with the Wind,drama
+Rebecca,thriller
+How Green Was My Valley,drama
+Mrs. Miniver,war
+Casablanca,romance
+Going My Way,musical
+The Lost Weekend,drama
+The Best Years of Our Lives,drama
+Gentleman's Agreement,drama
+Hamlet,drama
+All the King's Men,drama
+All About Eve,drama
+An American in Paris,musical
+The Greatest Show on Earth,drama
+From Here to Eternity,romance
+On the Waterfront,drama
+Marty,drama
+Around the World in 80 Days,adventure
+The Bridge on the River Kwai,war
+Gigi,musical
+Ben-Hur,epic
+The Apartment,comedy
+West Side Story,musical
+Lawrence of Arabia,epic
+Tom Jones,comedy
+My Fair Lady,musical
+The Sound of Music,musical
+A Man for All Seasons,drama
+In the Heat of the Night,crime
+Oliver!,musical
+Midnight Cowboy,drama
+Patton,war
+The French Connection,crime
+The Godfather,crime
+The Sting,crime
+The Godfather Part II,crime
+One Flew Over the Cuckoo's Nest,drama
+Rocky,sports
+Annie Hall,romantic comedy
+The Deer Hunter,war
+Kramer vs. Kramer,drama
+Ordinary People,drama
+Chariots of Fire,sports
+Gandhi,biography
+Terms of Endearment,drama
+Amadeus,biography
+Out of Africa,romance
+Platoon,war
+The Last Emperor,drama
+Rain Man,drama
+Driving Miss Daisy,drama
+Dances with Wolves,western
+The Silence of the Lambs,thriller
+Unforgiven,western
+Schindler's List,war
+Forrest Gump,drama
+Braveheart,war
+The English Patient,romance
+Titanic,romance
+Shakespeare in Love,romantic comedy
+American Beauty,drama
+Gladiator,epic
+A Beautiful Mind,biography
+Chicago,musical
+The Lord of the Rings: The Return of the King,fantasy

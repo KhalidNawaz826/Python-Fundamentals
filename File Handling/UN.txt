@@ -1,0 +1,31 @@
+Argentina,South America,2780400,45710000
+Australia,Oceania,7692024,26000000
+Austria,Europe,272304,7685432
+Canada,North America,9984670,38550000
+United States,North America,9833517,331900000
+Brazil,South America,8515767,214300000
+Chile,South America,756102,19600000
+Mexico,North America,1964375,128900000
+Colombia,South America,1141748,51600000
+Peru,South America,1285216,34000000
+Venezuela,South America,916445,28800000
+France,Europe,551695,67000000
+Germany,Europe,357386,83200000
+Italy,Europe,301340,59600000
+Spain,Europe,505990,47400000
+United Kingdom,Europe,243610,67800000
+Russia,Europe/Asia,17098242,146000000
+China,Asia,9596961,1412000000
+India,Asia,3287263,1408000000
+Pakistan,Asia,881913,241500000
+Bangladesh,Asia,148460,173000000
+Japan,Asia,377975,124000000
+Indonesia,Asia,1904569,276000000
+New Zealand,Oceania,268838,5100000
+South Africa,Africa,1219090,60900000
+Nigeria,Africa,923768,223000000
+Egypt,Africa,1010408,112000000
+Kenya,Africa,580367,55600000
+Ethiopia,Africa,1104300,126000000
+Turkey,Europe/Asia,783562,86200000
+Saudi Arabia,Asia,2149690,36200000

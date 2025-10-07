@@ -1,0 +1,31 @@
+Charles Babbage,is called the father of the computer.
+Augusta Ada Byron,was the first computer programmer.
+Alan Turing,was a prominent computer science theorist.
+Grace M. Hopper,developed the first compiler for a computer programming language.
+John Backus,led the team that developed FORTRAN.
+Ted Hoff,invented the microprocessor at Intel.
+John Mauchley,co-invented the ENIAC computer.
+John V. Atanasoff,developed the first electronic digital computer.
+J. Presper Eckert,co-invented the ENIAC computer.
+John von Neumann,developed the architecture used in most computers today.
+Reynold B. Johnson,invented the first disk drive at IBM.
+Harlan B. Mills,was a proponent of structured programming.
+Stan Mazor,co-designed the Intel 4004 microprocessor.
+Douglas Engelbart,invented the computer mouse and hypertext.
+Bill Gates,co-founded Microsoft Corporation.
+Stephen Jobs,co-founded Apple Computer.
+Tim Berners–Lee,invented the World Wide Web.
+Marc Andreessen,co-authored Mosaic, the first widely used web browser.
+Dennis Ritchie,co-created the C programming language and UNIX.
+Charles Simonyi,was chief architect of Microsoft Word and Excel.
+Robert Noyce,co-founded Intel and co-invented the integrated circuit.
+Paul Allen,co-founded Microsoft Corporation.
+Ken Thompson,co-created UNIX and the B programming language.
+Donald E. Knuth,wrote The Art of Computer Programming and developed TeX.
+Federico Faggin,led the design of the first commercial microprocessor (Intel 4004).
+Stephen Wozniak,co-founded Apple and designed the Apple I and Apple II.
+Alan Kay,developed the idea of object-oriented programming and graphical interfaces.
+Bjarne Stroustrup,created the C++ programming language.
+Richard M. Stallman,started the Free Software Foundation and the GNU Project.
+James Gosling,created the Java programming language.
+Linus Torvalds,created the Linux operating system kernel.

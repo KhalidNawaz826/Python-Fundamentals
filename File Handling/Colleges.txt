@@ -1,0 +1,24 @@
+Harvard University,MA,1636
+College of William and Mary,VA,1693
+Yale University,CT,1701
+Princeton University (College of New Jersey),NJ,1746
+University of Pennsylvania,PA,1740
+Columbia University (King's College),NY,1754
+Brown University (College of Rhode Island),RI,1764
+Rutgers University (Queen's College),NJ,1766
+Dartmouth College,NH,1769
+College of Charleston,SC,1770
+Salem College,NC,1772
+Dickinson College,PA,1773
+Hampden-Sydney College,VA,1775
+Transylvania University,KY,1780
+Washington and Lee University (Liberty Hall Academy),VA,1782
+Franklin and Marshall College (Franklin College),PA,1787
+Georgetown University,DC,1789
+University of North Carolina at Chapel Hill,NC,1789
+Williams College,MA,1793
+University of Vermont,VT,1791
+Bowdoin College,ME,1794
+Tusculum University,TN,1794
+Union College,NY,1795
+Middlebury College,VT,1800

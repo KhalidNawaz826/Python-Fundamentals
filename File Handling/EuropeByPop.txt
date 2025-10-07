@@ -1,0 +1,5 @@
+France,551695
+Spain,505990
+Germany,357386
+Italy,301340
+United Kingdom,243610

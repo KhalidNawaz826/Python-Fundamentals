@@ -1,0 +1,30 @@
+Canada's pop. density is 259,005.71 people per sq. mile.
+United States's pop. density is 29,627.95 people per sq. mile.
+Brazil's pop. density is 39,737.60 people per sq. mile.
+Argentina's pop. density is 60,826.95 people per sq. mile.
+Chile's pop. density is 38,576.63 people per sq. mile.
+Mexico's pop. density is 15,239.53 people per sq. mile.
+Colombia's pop. density is 22,126.90 people per sq. mile.
+Peru's pop. density is 37,800.47 people per sq. mile.
+Venezuela's pop. density is 31,821.01 people per sq. mile.
+France's pop. density is 8,234.25 people per sq. mile.
+Germany's pop. density is 4,295.50 people per sq. mile.
+Italy's pop. density is 5,056.04 people per sq. mile.
+Spain's pop. density is 10,674.89 people per sq. mile.
+United Kingdom's pop. density is 3,593.07 people per sq. mile.
+Russia's pop. density is 117,111.25 people per sq. mile.
+China's pop. density is 6,796.71 people per sq. mile.
+India's pop. density is 2,334.70 people per sq. mile.
+Pakistan's pop. density is 3,651.81 people per sq. mile.
+Bangladesh's pop. density is 858.15 people per sq. mile.
+Japan's pop. density is 3,048.19 people per sq. mile.
+Indonesia's pop. density is 6,900.61 people per sq. mile.
+Australia's pop. density is 295,847.08 people per sq. mile.
+New Zealand's pop. density is 52,713.33 people per sq. mile.
+South Africa's pop. density is 20,017.90 people per sq. mile.
+Nigeria's pop. density is 4,142.46 people per sq. mile.
+Egypt's pop. density is 9,021.50 people per sq. mile.
+Kenya's pop. density is 10,438.26 people per sq. mile.
+Ethiopia's pop. density is 8,764.29 people per sq. mile.
+Turkey's pop. density is 9,090.05 people per sq. mile.
+Saudi Arabia's pop. density is 59,383.70 people per sq. mile.
